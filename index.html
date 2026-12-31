@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VegMe · Jacksonville</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <header><div class="brand">🌿 VegMe</div><span>Jacksonville, Florida</span></header>
+    <section class="hero">
+      <p class="eyebrow">Find your next meal</p>
+      <h1>Vegetarian choices, easy to find.</h1>
+      <p>Enter a Jacksonville ZIP code to browse restaurant menu items with source and verification details.</p>
+      <form id="search"><label for="zip">ZIP code</label><div class="search-row"><input id="zip" name="zip" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" placeholder="Try 32204" required><button type="submit">Find food</button></div></form>
+    </section>
+    <p class="notice">Pilot catalog: listings are curated and may not include every current dish. Some listings are fictional demos. Check the full menu, item source, and restaurant before ordering.</p>
+    <section aria-live="polite"><h2 id="heading">Restaurants</h2><p id="status">Search a ZIP code to get started.</p><div id="results" class="results"></div></section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

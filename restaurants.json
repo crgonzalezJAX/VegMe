@@ -1,0 +1,3644 @@
+[
+  {
+    "id": "riverside-green",
+    "name": "Riverside Green Kitchen",
+    "kind": "Restaurant",
+    "neighborhood": "Riverside",
+    "zip_code": "32204",
+    "menu": [
+      {
+        "name": "Roasted vegetable bowl",
+        "description": "Rice, seasonal vegetables, chickpeas, tahini",
+        "vegan": true,
+        "evidence": {
+          "status": "demo",
+          "source_url": null,
+          "checked_at": null
+        }
+      },
+      {
+        "name": "Caprese sandwich",
+        "description": "Mozzarella, tomato, basil",
+        "vegan": false,
+        "evidence": {
+          "status": "demo",
+          "source_url": null,
+          "checked_at": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "five-points-wraps",
+    "name": "Five Points Wraps",
+    "kind": "Quick bite",
+    "neighborhood": "Five Points",
+    "zip_code": "32204",
+    "menu": [
+      {
+        "name": "Falafel wrap",
+        "description": "Falafel, lettuce, cucumber, hummus",
+        "vegan": true,
+        "evidence": {
+          "status": "demo",
+          "source_url": null,
+          "checked_at": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "downtown-table",
+    "name": "Downtown Garden Table",
+    "kind": "Restaurant",
+    "neighborhood": "Downtown",
+    "zip_code": "32202",
+    "menu": [
+      {
+        "name": "Black bean tacos",
+        "description": "Black beans, cabbage, avocado",
+        "vegan": true,
+        "evidence": {
+          "status": "demo",
+          "source_url": null,
+          "checked_at": null
+        }
+      },
+      {
+        "name": "Mushroom flatbread",
+        "description": "Mushrooms, cheese, herbs",
+        "vegan": false,
+        "evidence": {
+          "status": "demo",
+          "source_url": null,
+          "checked_at": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "san-marco-bites",
+    "name": "San Marco Bites",
+    "kind": "Quick bite",
+    "neighborhood": "San Marco",
+    "zip_code": "32207",
+    "menu": [
+      {
+        "name": "Hummus pita",
+        "description": "Hummus, tomato, cucumber, greens",
+        "vegan": true,
+        "evidence": {
+          "status": "demo",
+          "source_url": null,
+          "checked_at": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "true-food-kitchen-jacksonville",
+    "name": "True Food Kitchen",
+    "kind": "Restaurant",
+    "neighborhood": "St. Johns Town Center",
+    "address": "5205 Big Island Drive, Jacksonville, FL 32246",
+    "zip_code": "32246",
+    "menu_url": "https://order.truefoodkitchen.com/menu/jacksonville",
+    "menu": [
+      {
+        "name": "Ancient Grain Bowl",
+        "description": "Grains, sweet potato, vegetables, avocado, and pistachio pesto.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/locations/jacksonville/",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Spaghetti Squash Casserole",
+        "description": "Spaghetti squash with tomato sauce, onions, and mozzarella.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/locations/jacksonville/",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Korean Noodle Bowl",
+        "description": "Glass noodles with mushrooms, spinach, carrots, and bean sprouts.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Margherita Pizza",
+        "description": "Mozzarella, tomato sauce, and basil.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/locations/jacksonville/",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "True Crisp'd Air-Fried French Fries",
+        "description": "Air-fried fries; marked vegan on the restaurant menu.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Mediterranean Hummus",
+        "description": "Hummus with herb and pepper spreads and flatbread.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Edamame Dumplings",
+        "description": "Dumplings with dashi, basil, sesame, and truffle oil.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Charred Cauliflower",
+        "description": "Cauliflower with dates, harissa tahini, herbs, and pistachio.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Teriyaki Quinoa Bowl",
+        "description": "Quinoa and rice with vegetables and sesame.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Vegan Double Cheeseburger",
+        "description": "Portobello, beet, and walnut patty with vegan cheese.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Spinach & Wild Mushroom Pizza",
+        "description": "Mushrooms, spinach, garlic purée, and almond ricotta.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chopped Salad",
+        "description": "Greens, cheddar, farro, fruit, nuts, and vinaigrette.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Organic Tuscan Kale Salad",
+        "description": "Kale with parmesan, breadcrumbs, lemon, and garlic.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Simple Salad",
+        "description": "Side salad; marked vegan on the restaurant menu.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Seasonal Roasted Veggies",
+        "description": "Seasonal vegetable side; ask about today's selection.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Sweet Potato Chips",
+        "description": "Sweet potato side; marked vegan on the restaurant menu.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Flourless Chocolate Cake",
+        "description": "Chocolate dessert with vegan ice cream and almonds.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chocolate Chip Cookie",
+        "description": "House-made cookie; marked vegan on the restaurant menu.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Vegan Vanilla Ice Cream",
+        "description": "Plant-based vanilla ice cream.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Puffed Sourdough & Whipped Ricotta",
+        "description": "Sourdough with ricotta and a honey drizzle; confirm Jacksonville availability.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.truefoodkitchen.com/whats-new/fall-winter-menu-2026/",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Roasted Butternut Squash Pizza",
+        "description": "Squash, almond ricotta, kale, onions, and raisins; confirm Jacksonville availability.",
+        "vegan": true,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.truefoodkitchen.com/whats-new/fall-winter-menu-2026/",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Squash Pie",
+        "description": "Squash dessert with spices and coconut cream; confirm Jacksonville availability.",
+        "vegan": true,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.truefoodkitchen.com/whats-new/fall-winter-menu-2026/",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Seasonal Ingredient Salad",
+        "description": "Roasted vegetables, beans, fruit, and vinaigrette; limited-time item, confirm Jacksonville availability.",
+        "vegan": true,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.truefoodkitchen.com/whats-new/the-archives/",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chef-Crafted Seasonal Soup",
+        "description": "Soup ingredients change; ask the restaurant whether today's soup is vegetarian.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Spicy Panang Curry Bowl",
+        "description": "Curry bowl with shellfish broth.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/locations/jacksonville/",
+          "checked_at": "2026-12-30",
+          "reason": "Menu lists shellfish curry broth."
+        }
+      },
+      {
+        "name": "Lemon Blueberry Muffin",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Brunch",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Bananas Foster Chia Seed Pudding",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Brunch",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Avocado Toast",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Brunch",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Mediterranean Breakfast Bowl",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Brunch",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Farmers Market Scramble",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Brunch",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Southwest Tofu Scramble",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Brunch",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Blueberry Pancakes",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Brunch",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kid's Blueberry Pancake",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kid's Cookie & Ice Cream Sundae",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kid's Penne Pasta",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kid's Cheese Pizza",
+        "description": "Marked vegetarian or vegan on the restaurant menu; confirm current availability.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Rancher's Hash",
+        "description": "Brunch hash with beef.",
+        "section": "Brunch",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Menu lists beef."
+        }
+      },
+      {
+        "name": "Kid's Chicken Teriyaki Bowl",
+        "description": "Chicken bowl.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Menu lists chicken."
+        }
+      },
+      {
+        "name": "Kid's Grass-Fed Cheeseburger",
+        "description": "Beef burger.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Menu lists beef."
+        }
+      },
+      {
+        "name": "Kid's Chicken Tender Plate",
+        "description": "Chicken tenders.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Menu lists chicken."
+        }
+      },
+      {
+        "name": "All-American Burger",
+        "description": "Menu item contains meat.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Grass-Fed Burger",
+        "description": "Menu item contains meat.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Turkey Burger",
+        "description": "Menu item contains meat.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Pepperoni Pizza",
+        "description": "Menu item contains pepperoni.",
+        "section": "Pizzas",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists pepperoni."
+        }
+      },
+      {
+        "name": "Chinese Chicken Salad",
+        "description": "Menu item contains chicken.",
+        "section": "Salads",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken."
+        }
+      },
+      {
+        "name": "True Crisp'd Chicken Tender Plate",
+        "description": "Menu item contains chicken.",
+        "section": "Chicken",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken."
+        }
+      },
+      {
+        "name": "TFK Classic Chicken Sandwich",
+        "description": "Menu item contains chicken.",
+        "section": "Chicken",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken."
+        }
+      },
+      {
+        "name": "Buffalo Chicken Sandwich",
+        "description": "Menu item contains chicken.",
+        "section": "Chicken",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken."
+        }
+      },
+      {
+        "name": "Southeast Asian Shrimp",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Entrees",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Grilled Sustainable Salmon",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Entrees",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Jambalaya Pasta",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Entrees",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Tahitian Tombo Tuna Poke Bowl",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Entrees",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Chicken Parmesan",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Entrees",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Lasagne al Pesto",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Entrees",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Steak Frites",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Entrees",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Chocolate Chip Cookie à la Mode",
+        "description": "Warm cookie with vegan vanilla ice cream; marked vegan on the menu.",
+        "section": "Desserts",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-6-Summer.pdf",
+          "checked_at": "2026-12-30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "talkin-tacos-town-center",
+    "name": "Talkin' Tacos",
+    "kind": "Quick bite",
+    "neighborhood": "Town Center",
+    "address": "4853 Big Island Drive #9, Jacksonville, FL 32246",
+    "zip_code": "32246",
+    "menu_url": "https://talkintacos.net/menu/town-center",
+    "menu": [
+      {
+        "name": "Hongos Tacos",
+        "description": "Mushroom tacos with black bean salsa, pico de gallo, and cilantro.",
+        "vegan": true,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Tacos"
+      },
+      {
+        "name": "Bean Tacos",
+        "description": "Bean and rice tacos with lettuce, pico de gallo, and guacamole.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://talkintacos.net/food/vegetarian-food",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Tacos"
+      },
+      {
+        "name": "Bean Rice Bowl",
+        "description": "Rice and beans in a crisp tortilla bowl with vegetables and cotija.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://talkintacos.net/food/vegetarian-food",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Bowls"
+      },
+      {
+        "name": "Bean Burrito",
+        "description": "Beans, rice, cheese, vegetables, and chips.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://talkintacos.net/food/vegetarian-food",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Burritos"
+      },
+      {
+        "name": "Hongos Burrito",
+        "description": "Mushrooms, beans, rice, vegetables, and chips.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://talkintacos.net/food/vegetarian-food",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Burritos"
+      },
+      {
+        "name": "Refried Beans",
+        "description": "Seasoned bean side that the restaurant lists as vegetarian.",
+        "vegan": false,
+        "evidence": {
+          "status": "confirmed",
+          "source_url": "https://talkintacos.net/food/vegetarian-food",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Sides"
+      },
+      {
+        "name": "Guacamole and Chips",
+        "description": "Avocado dip and chips; confirm preparation and chips ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Starters"
+      },
+      {
+        "name": "Pico de Gallo and Chips",
+        "description": "Tomato salsa and chips; confirm chips ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Starters"
+      },
+      {
+        "name": "Jalapeño Taki Queso and Chips",
+        "description": "Cheese dip and chips; confirm cheese and seasoning ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Starters"
+      },
+      {
+        "name": "Street Corn in a Cup",
+        "description": "Corn with mayo, cotija, and seasoning; confirm ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Sides"
+      },
+      {
+        "name": "Sweet Plantains",
+        "description": "Fried plantain side; confirm cooking oil and preparation.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Sides"
+      },
+      {
+        "name": "Fries",
+        "description": "Potato side; confirm cooking oil and shared-fryer preparation.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        },
+        "section": "Sides"
+      },
+      {
+        "name": "Birria Tacos",
+        "description": "Tacos with beef birria.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Menu lists beef birria."
+        },
+        "section": "Tacos"
+      },
+      {
+        "name": "App Trio",
+        "description": "Guacamole, pico de gallo, queso, and chips; check cheese ingredients.",
+        "section": "Starters",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Street Corn Nachos",
+        "description": "Nachos with corn, cheese sauce, pico, guacamole, crema, and seasonings; check ingredients.",
+        "section": "Starters",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Loaded Nachos",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Starters",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Loaded Fries",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Starters",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "The Taco Trio",
+        "description": "Choice of filling or protein; select and verify a meat-free configuration.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Add Extra Taco",
+        "description": "Choice of filling or protein; select and verify a meat-free configuration.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Party Platter",
+        "description": "Choice of filling or protein; select and verify a meat-free configuration.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cali Burrito",
+        "description": "Choice of filling or protein; select and verify a meat-free configuration.",
+        "section": "Burritos",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Taco Salad",
+        "description": "Choice of filling or protein; select and verify a meat-free configuration.",
+        "section": "Bowls",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Crispy Stack Wrap",
+        "description": "Choice of filling or protein; select and verify a meat-free configuration.",
+        "section": "Specialties",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Tomato Basil Ramen",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Specialties",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Guacamole",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Pico de Gallo",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Jalapeño Taki Queso",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Mexican Rice",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Consommé",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Tomato Basil Soup",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chips",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kids' Tacos",
+        "description": "Choice of filling or protein; select and verify a meat-free configuration.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kids' Burrito",
+        "description": "Choice of filling or protein; select and verify a meat-free configuration.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kids' Quesadilla",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Kids",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Sugar Cinnamon Churros",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Churros",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cookies and Cream Churros",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Churros",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Strawberry Cream Churros",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Churros",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Biscoff Churros",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Churros",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Dulce de Leche Churros",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Churros",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Guava and Cream Churros",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Churros",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Loaded Churros",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Churros",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chamoy Gummies with Tajin",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Dessert",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Tres Leches Cake",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Dessert",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cheesecake",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Dessert",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Bang Bang Shrimp Tacos",
+        "description": "Menu item contains seafood.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies seafood in this item."
+        }
+      },
+      {
+        "name": "Chicken Achiote",
+        "description": "Menu item contains chicken.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies chicken in this item."
+        }
+      },
+      {
+        "name": "Southwest Chicken Tacos",
+        "description": "Menu item contains chicken.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies chicken in this item."
+        }
+      },
+      {
+        "name": "Carne Asada Tacos",
+        "description": "Menu item contains beef.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Caribbean Carne Tacos",
+        "description": "Menu item contains beef.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Mahi Mahi Tacos",
+        "description": "Menu item contains seafood.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies seafood in this item."
+        }
+      },
+      {
+        "name": "Steak Al Pastor Tacos",
+        "description": "Menu item contains beef.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Birria Taki Tacos",
+        "description": "Menu item contains beef.",
+        "section": "Tacos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Birria Burrito",
+        "description": "Menu item contains beef.",
+        "section": "Burritos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Chicken Burrito",
+        "description": "Menu item contains chicken.",
+        "section": "Burritos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies chicken in this item."
+        }
+      },
+      {
+        "name": "Steak Burrito",
+        "description": "Menu item contains beef.",
+        "section": "Burritos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Mahi Mahi Burrito",
+        "description": "Menu item contains seafood.",
+        "section": "Burritos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies seafood in this item."
+        }
+      },
+      {
+        "name": "Shrimp Burrito",
+        "description": "Menu item contains seafood.",
+        "section": "Burritos",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies seafood in this item."
+        }
+      },
+      {
+        "name": "Quesabirria",
+        "description": "Menu item contains beef.",
+        "section": "Quesadillas",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Chicken Quesabirria",
+        "description": "Menu item contains chicken.",
+        "section": "Quesadillas",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies chicken in this item."
+        }
+      },
+      {
+        "name": "Steak Quesabirria",
+        "description": "Menu item contains beef.",
+        "section": "Quesadillas",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Pabellon Quesabirria",
+        "description": "Menu item contains beef.",
+        "section": "Quesadillas",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Pabellon Chicken Quesabirria",
+        "description": "Menu item contains chicken.",
+        "section": "Quesadillas",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies chicken in this item."
+        }
+      },
+      {
+        "name": "Pabellon Steak Quesabirria",
+        "description": "Menu item contains beef.",
+        "section": "Quesadillas",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Birria Rice Bowl",
+        "description": "Menu item contains beef.",
+        "section": "Bowls",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Chicken Rice Bowl",
+        "description": "Menu item contains chicken.",
+        "section": "Bowls",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies chicken in this item."
+        }
+      },
+      {
+        "name": "Steak Rice Bowl",
+        "description": "Menu item contains beef.",
+        "section": "Bowls",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Shrimp Rice Bowl",
+        "description": "Menu item contains seafood.",
+        "section": "Bowls",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies seafood in this item."
+        }
+      },
+      {
+        "name": "Mahi Mahi Rice Bowl",
+        "description": "Menu item contains seafood.",
+        "section": "Bowls",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies seafood in this item."
+        }
+      },
+      {
+        "name": "Birria Ramen",
+        "description": "Menu item contains beef.",
+        "section": "Specialties",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Birria Grilled Cheese",
+        "description": "Menu item contains beef.",
+        "section": "Specialties",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu identifies beef in this item."
+        }
+      },
+      {
+        "name": "Taco Tuesday Special for One",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Promotions",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Taco Tuesday Special for Two",
+        "description": "Menu item needs an ingredient or preparation check before vegetarian confirmation.",
+        "section": "Promotions",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://talkintacos.net/menu/town-center",
+          "checked_at": "2026-12-30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "panera-baymeadows",
+    "name": "Panera Bread",
+    "kind": "Quick bite",
+    "neighborhood": "Baymeadows",
+    "address": "9485 Baymeadows Rd, Jacksonville, FL 32256",
+    "zip_code": "32256",
+    "menu_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+    "menu": [
+      {
+        "name": "Mediterranean Veggie",
+        "description": "Sandwich with hummus, vegetables, and feta; confirm the cheese ingredients and local availability.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/products/mediterranean-veggie.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Grilled Cheese",
+        "description": "Cheese sandwich; cheese enzymes may be animal-derived.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/products/grilled-cheese.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Greek Salad",
+        "description": "Listed in Panera's vegetarian category; confirm local availability and ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "All-In Veggie Market Bowl",
+        "description": "Listed in Panera's vegetarian category; confirm local availability and ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Creamy Tomato Soup",
+        "description": "Listed in Panera's vegetarian category; confirm local availability and ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Fruit Cup",
+        "description": "Fruit side listed in Panera's vegetarian category; confirm local availability.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Toasted Caprese Focaccia",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Farmhouse Crunch Salad",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Harvest Medley Salad",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Autumn Squash Soup",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Mac & Cheese",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Croissant Egg & Cheese Sandwich",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Garden Avo & Egg White Sandwich",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Ciabatta Egg & Cheese Sandwich",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Four Cheese Soufflé",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Greek Yogurt with Berries Parfait",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Steel Cut Oatmeal with Strawberries & Pecans",
+        "description": "Listed in Panera’s vegetarian category; confirm ingredients and availability at this café.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Fuji Apple Chicken Salad",
+        "description": "Salad with chicken.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/salads.html",
+          "checked_at": "2026-12-30",
+          "reason": "Menu lists chicken."
+        }
+      },
+      {
+        "name": "Asiago Everything Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cinnamon Crunch Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Asiago Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chocolate Chip Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Everything Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Blueberry Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Sesame Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Plain Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cinnamon Swirl & Raisin Bagel",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Multigrain Bagel Flat",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Asiago Croissant Twists",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cinnamon Croissant Bites",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cocoa Marshmallow Cake Slice",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cherry Pastry",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Almond Pastry",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cranberry Orange Slice",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chocolate Coconut Macaroon",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Coconut Macaroon",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Dubai Style Chocolate Pistachio Cookie",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Candy Cookie",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Oatmeal Raisin with Berries Cookie",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chocolate Chipper Cookie",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Heart Cookie",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Mitten Cookie",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kitchen Sink Cookie",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Brownie",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Pecan Braid",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chocolate Croissant",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Cinnamon Roll",
+        "description": "Listed in the national vegetarian category; confirm ingredients and local availability.",
+        "section": "Bakery",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.panerabread.com/en-us/menu/categories/vegetarian.html",
+          "checked_at": "2026-12-30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mcdonalds-baymeadows",
+    "name": "McDonald's",
+    "kind": "Fast food",
+    "neighborhood": "Baymeadows",
+    "address": "8590 Baymeadows Rd, Jacksonville, FL 32256",
+    "zip_code": "32256",
+    "menu_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+    "menu": [
+      {
+        "name": "Apple Slices",
+        "description": "Packaged apple side; McDonald's does not designate U.S. menu items as vegetarian.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/product/apple-slices.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Fruit & Maple Oatmeal",
+        "description": "McDonald's lists this as a meatless breakfast choice, but does not designate it vegetarian; confirm local availability.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/faq/do-you-have-vegetarian-breakfast-options.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "World Famous Fries",
+        "description": "Fries prepared with beef flavoring.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/faq/do-you-add-any-type-of-flavor-when-preparing-your-fries.html",
+          "checked_at": "2026-12-30",
+          "reason": "McDonald’s says supplier oil contains beef flavoring."
+        }
+      },
+      {
+        "name": "Hash Browns",
+        "description": "Breakfast potato side; the restaurant says this item is not vegetarian.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/faq/are-mcdonalds-hash-browns-vegan-or-vegetarian.html",
+          "checked_at": "2026-12-30",
+          "reason": "McDonald’s says U.S. hash browns are not vegetarian."
+        }
+      },
+      {
+        "name": "Bagel (plain)",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Egg and Cheese Bagel",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Egg Cheese Biscuit",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Hotcakes",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "OREO McFlurry",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Sweets & Treats",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "M&M'S McFlurry",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Sweets & Treats",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Vanilla Cone",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Sweets & Treats",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Hot Fudge Sundae",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Sweets & Treats",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Hot Caramel Sundae",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Sweets & Treats",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Baked Apple Pie",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Sweets & Treats",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chocolate Chip Cookie",
+        "description": "Check ingredients, preparation, and availability; McDonald’s does not designate U.S. items vegetarian.",
+        "section": "Sweets & Treats",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Big Mac",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Quarter Pounder with Cheese",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Double Quarter Pounder with Cheese",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Quarter Pounder with Cheese Deluxe",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "McDouble",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Daily Double",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Bacon Quarter Pounder with Cheese",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Cheeseburger",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Double Cheeseburger",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Hamburger",
+        "description": "Menu item contains beef.",
+        "section": "Burgers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "McCrispy",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "Deluxe McCrispy",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "Spicy McCrispy",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "Spicy Deluxe McCrispy",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "Filet-O-Fish",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "McChicken",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "Chicken McNuggets",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "McCrispy Strips",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "McCrispy Ranch Snack Wrap",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "McCrispy Spicy Snack Wrap",
+        "description": "Menu item contains chicken or fish.",
+        "section": "Chicken & Fish",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken or fish."
+        }
+      },
+      {
+        "name": "Bacon, Egg & Cheese Biscuit",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Egg McMuffin",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Sausage McMuffin",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Sausage McMuffin with Egg",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Sausage Biscuit",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Sausage Biscuit with Egg",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Bacon, Egg & Cheese McGriddles",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Sausage McGriddles",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Sausage, Egg & Cheese McGriddles",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Bacon, Egg & Cheese Bagel",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Sausage, Egg & Cheese Bagel",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Steak, Egg & Cheese Bagel",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Big Breakfast",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Big Breakfast with Hotcakes",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Hotcakes and Sausage",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Sausage Burrito",
+        "description": "Menu item contains meat.",
+        "section": "Breakfast",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "Hamburger Happy Meal",
+        "description": "Menu item contains meat.",
+        "section": "Happy Meal",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "4 Piece Chicken McNuggets Happy Meal",
+        "description": "Menu item contains meat.",
+        "section": "Happy Meal",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      },
+      {
+        "name": "6 Piece Chicken McNuggets Happy Meal",
+        "description": "Menu item contains meat.",
+        "section": "Happy Meal",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat."
+        }
+      }
+    ]
+  },
+  {
+    "id": "maggianos-town-center",
+    "name": "Maggiano's Little Italy",
+    "kind": "Restaurant",
+    "neighborhood": "St. Johns Town Center",
+    "address": "10367 Midtown Pkwy., Jacksonville, FL 32246",
+    "zip_code": "32246",
+    "menu_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+    "menu": [
+      {
+        "name": "Eggplant Parmesan",
+        "description": "Eggplant with spaghetti and marinara; confirm cheese ingredients and preparation.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Parmesan Stuffed Mushrooms",
+        "description": "Mushroom starter; confirm cheese and sauce ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Zucchini Fritté",
+        "description": "Fried zucchini with aioli; confirm fryer and sauce ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Truffle Garlic Bread",
+        "description": "Bread with cheese and ricotta butter; confirm cheese ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Crispy Mozzarella",
+        "description": "Fried mozzarella with marinara; confirm cheese and fryer preparation.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Tomato Bruschetta",
+        "description": "Tomato starter with ricotta and pesto; confirm cheese ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Roman-Style Flatbread: Margherita",
+        "description": "Margherita flatbread; confirm cheese ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Italian Chopped Salad",
+        "description": "Vegetable salad without added meat; confirm cheese and dressing ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Spaghetti with Marinara",
+        "description": "Spaghetti with marinara rather than meat sauce; confirm pasta and sauce ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Mushroom Ravioli",
+        "description": "Mushroom ravioli with cream sauce; confirm cheese and sauce ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Four-Cheese Ravioli",
+        "description": "Cheese ravioli with pesto and parmesan cream; confirm cheese ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Fresh Grilled Asparagus",
+        "description": "Asparagus side; confirm preparation ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Roasted Garlic Broccoli",
+        "description": "Broccoli side; confirm preparation ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Crispy Vesuvio Potatoes",
+        "description": "Potato side; confirm cooking method and ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Spaghetti Aglio Olio",
+        "description": "Garlic and oil pasta side; confirm pasta and preparation ingredients.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Italian Meatballs",
+        "description": "Meatballs with marinara.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Menu lists meatballs."
+        }
+      },
+      {
+        "name": "Calamari Fritté",
+        "description": "Menu item contains seafood or sausage.",
+        "section": "Appetizers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood or sausage."
+        }
+      },
+      {
+        "name": "Crab Cakes",
+        "description": "Menu item contains seafood or sausage.",
+        "section": "Appetizers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood or sausage."
+        }
+      },
+      {
+        "name": "Roman-Style Flatbread: Italian Sausage",
+        "description": "Menu item contains seafood or sausage.",
+        "section": "Appetizers",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood or sausage."
+        }
+      },
+      {
+        "name": "Maggiano's Salad",
+        "description": "Menu item contains bacon.",
+        "section": "Salads",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists bacon."
+        }
+      },
+      {
+        "name": "Chef's Signature Caesar",
+        "description": "Caesar salad with dressing, parmesan, and croutons.",
+        "section": "Salads",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Check dressing for anchovies."
+        }
+      },
+      {
+        "name": "Chicken Fettuccine Alfredo",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Shrimp Fettuccine Alfredo",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Mom's Lasagna",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Jumbo Stuffed Shells",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Fettuccine Bolognese",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Rigatoni alla Vodka with Italian Sausage",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Rigatoni alla Vodka with Shrimp",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Baked Ziti",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Our Famous Rigatoni D",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Spaghetti & Meatballs",
+        "description": "Menu item contains meat or seafood.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists meat or seafood."
+        }
+      },
+      {
+        "name": "Rigatoni alla Vodka",
+        "description": "Rigatoni with tomato vodka sauce and Calabrian chiles.",
+        "section": "Pasta",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Confirm a plain version without sausage or shrimp is offered."
+        }
+      },
+      {
+        "name": "Blackened Salmon with Crispy Calabrian Shrimp",
+        "description": "Menu item contains seafood.",
+        "section": "Seafood",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood."
+        }
+      },
+      {
+        "name": "Grilled Salmon",
+        "description": "Menu item contains seafood.",
+        "section": "Seafood",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood."
+        }
+      },
+      {
+        "name": "Branzino Crab Imperial",
+        "description": "Menu item contains seafood.",
+        "section": "Seafood",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood."
+        }
+      },
+      {
+        "name": "Shrimp Scampi",
+        "description": "Menu item contains seafood.",
+        "section": "Seafood",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood."
+        }
+      },
+      {
+        "name": "Shrimp Fra Diavolo",
+        "description": "Menu item contains seafood.",
+        "section": "Seafood",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood."
+        }
+      },
+      {
+        "name": "Chef KB's Lobster Carbonara",
+        "description": "Menu item contains seafood.",
+        "section": "Seafood",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood."
+        }
+      },
+      {
+        "name": "Linguine di Mare",
+        "description": "Menu item contains seafood.",
+        "section": "Seafood",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood."
+        }
+      },
+      {
+        "name": "Linguine alle Vongole",
+        "description": "Menu item contains seafood.",
+        "section": "Seafood",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists seafood."
+        }
+      },
+      {
+        "name": "Chicken Parmesan",
+        "description": "Menu item contains chicken.",
+        "section": "Chicken",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken."
+        }
+      },
+      {
+        "name": "Chicken Piccata",
+        "description": "Menu item contains chicken.",
+        "section": "Chicken",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken."
+        }
+      },
+      {
+        "name": "Chicken Francese",
+        "description": "Menu item contains chicken.",
+        "section": "Chicken",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken."
+        }
+      },
+      {
+        "name": "Chicken Marsala",
+        "description": "Menu item contains chicken.",
+        "section": "Chicken",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists chicken."
+        }
+      },
+      {
+        "name": "Center-Cut Filet Mignon",
+        "description": "Menu item contains beef.",
+        "section": "Steak",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Bone-In Ribeye",
+        "description": "Menu item contains beef.",
+        "section": "Steak",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Beef Tenderloin Medallions",
+        "description": "Menu item contains beef.",
+        "section": "Steak",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30",
+          "reason": "Restaurant menu lists beef."
+        }
+      },
+      {
+        "name": "Garlic Mashed Potatoes",
+        "description": "Potato side; confirm butter, stock, and preparation.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Spaghetti Marinara",
+        "description": "Side portion with marinara; confirm pasta and sauce ingredients.",
+        "section": "Sides",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Marco's Meal for Two",
+        "description": "Choice-based meal; select and verify meat-free appetizer, pasta, and dessert options.",
+        "section": "Dinner combos",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://www.maggianos.com/menus/10367-midtown-pkwy",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Holiday Carryout Bundle",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Family Meal for 2",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Family Meal for 4",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Meals for 8-10",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Spaghetti Meat Sauce",
+        "description": "Menu lists meat sauce.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: meat sauce"
+        }
+      },
+      {
+        "name": "Side Meatballs",
+        "description": "Menu lists meatballs.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: meatballs"
+        }
+      },
+      {
+        "name": "Side Chef's Signature Caesar",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Side Maggiano's Salad",
+        "description": "Menu lists bacon.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: bacon"
+        }
+      },
+      {
+        "name": "Side Italian Chopped Salad",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Gigi's Butter Cake",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "New York Style Cheesecake",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Apple Crostada",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Chocolate Layered Cake",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Tiramisu",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Vera's Lemon Cookies (6 cookies)",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Whole New York Style Cheesecake",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Gluten Free Chef's Signature Caesar",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Gluten Free Italian Chopped Salad",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Gluten Free Maggiano's Salad",
+        "description": "Menu lists bacon.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: bacon"
+        }
+      },
+      {
+        "name": "Gluten Free Chicken Parmesan",
+        "description": "Menu lists chicken.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: chicken"
+        }
+      },
+      {
+        "name": "Gluten Free Fusilli Marinara",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Gluten Free Fusilli Alfredo",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Gluten Free Shrimp Fusilli Alfredo",
+        "description": "Menu lists shrimp.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: shrimp"
+        }
+      },
+      {
+        "name": "Our Famous Rigatoni \"D\" with Gluten Free Fusilli",
+        "description": "Menu lists chicken.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: chicken"
+        }
+      },
+      {
+        "name": "Gluten Free Fusilli alla Vodka",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Gluten Free Center-Cut Filet Mignon",
+        "description": "Beef filet.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists beef filet."
+        }
+      },
+      {
+        "name": "Gluten Free Grilled Salmon",
+        "description": "Menu lists salmon.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: salmon"
+        }
+      },
+      {
+        "name": "Gluten Free Shrimp Scampi",
+        "description": "Menu lists shrimp.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: shrimp"
+        }
+      },
+      {
+        "name": "Gluten Free Shrimp Fra Diavolo",
+        "description": "Menu lists shrimp.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: shrimp"
+        }
+      },
+      {
+        "name": "Kid's Cheese Flatbread Pizza",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kid’s Cheese Ravioli with Marinara",
+        "description": "Check ingredients and preparation before confirming vegetarian status.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kid's Pasta",
+        "description": "Choose Alfredo, butter, or marinara. Confirm ingredients and preparation.",
+        "vegan": false,
+        "evidence": {
+          "status": "needs_verification",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30"
+        }
+      },
+      {
+        "name": "Kid's Spaghetti & Giant Meatball",
+        "description": "Menu lists meatball.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: meatball"
+        }
+      },
+      {
+        "name": "Kid's Breaded Chicken Breast",
+        "description": "Menu lists chicken.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: chicken"
+        }
+      },
+      {
+        "name": "Kid's Grilled Chicken Breast",
+        "description": "Menu lists chicken.",
+        "vegan": false,
+        "evidence": {
+          "status": "excluded",
+          "source_url": "https://orders.maggianos.com/menu/jacksonville",
+          "checked_at": "2026-12-30",
+          "reason": "Ordering menu lists animal ingredients: chicken"
+        }
+      }
+    ]
+  }
+]
